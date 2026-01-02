@@ -1,0 +1,10 @@
+# Project dependencies for In-Memory Python Console Todo Application
+# Using standard library only as per constraints, but including testing framework
+
+# Testing
+pytest>=7.0.0
+pytest-mock>=3.0.0
+
+# Optional CLI enhancement (if needed)
+# argparse is part of standard library, so not needed in requirements
+# click>=8.0.0  # Uncomment if we decide to use click instead of argparse

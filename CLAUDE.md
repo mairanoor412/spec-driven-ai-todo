@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.13+ (as specified in constraints) + Standard library only with potential minimal external packages for CLI interaction (argparse, datetime, etc.) (001-console-todo-app)
+- In-memory data structures only (dicts, lists) - no persistent storage as per constraints (001-console-todo-app)
+
+## Recent Changes
+- 001-console-todo-app: Added Python 3.13+ (as specified in constraints) + Standard library only with potential minimal external packages for CLI interaction (argparse, datetime, etc.)
